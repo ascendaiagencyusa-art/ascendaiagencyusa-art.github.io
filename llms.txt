@@ -1,0 +1,16 @@
+# Orvo
+
+> Orvo is a US B2B growth agency. It books qualified sales meetings with done-for-you outbound (cold email and manual LinkedIn), and adds SEO, AI search optimization and email marketing.
+
+## Services and prices (USD)
+- Pipeline Sprint: $497 one-time. 500 verified decision-makers plus a 3-email sequence.
+- Founding Outbound: $1,497/month, 3-month minimum. Cold email program with 90-day promise of 6 qualified meetings.
+- Pipeline Pro: $2,497/month. Adds manual LinkedIn outreach from the client's profile and HubSpot CRM setup.
+- SEO & AI Search Setup: $997 one-time. Technical SEO, schema, 4 optimized pages, Google Business Profile.
+- SEO Growth: $997/month. 4 articles a month, on-page and local SEO, monthly report.
+- Email Nurture Engine: $797/month. Welcome sequence and twice-monthly newsletter to opted-in contacts.
+
+## Links
+- [Home](https://ascendaiagencyusa-art.github.io/)
+- [Terms, refunds and privacy](https://ascendaiagencyusa-art.github.io/terms.html)
+- Contact: ascendai.agencyusa@gmail.com
